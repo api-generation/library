@@ -10,8 +10,8 @@ modelConfig:
       implementNode: true
       immutable: false
 dependencies:
-  "mghaigh/personal-details": "1.0.0"
-  "mghaigh/core-types": "1.0.0"
+  "api-generation/personal-details": "1.0.0"
+  "api-generation/core-types": "1.0.0"
 loader:
   loaderURL: "http://localhost:7010"
   configFilePath: "mghaigh/common-config/config/loaders/ea-xmi/config.yaml"
@@ -24,17 +24,17 @@ generators:
   #    configFilePath: "mghaigh/common-config/config/generators/elastic-mapper/config.yaml"
   graphql:
     generatorURL: "http://localhost:9025"
-    configFilePath: "mghaigh/common-config/config/generators/graphql/config.yaml"
+    configFilePath: "api-generation/common-config/config/generators/graphql/config.yaml"
   #  mk-docs:
   #    generatorURL: "http://localhost:9020"
   #    configFilePath: "mghaigh/common-config/config/generators/mkdoc/config.yaml"
   openapi:
     generatorURL: "http://localhost:9010"
-    configFilePath: "mghaigh/common-config/config/generators/openapi/config.yaml"
+    configFilePath: "api-generation/common-config/config/generators/openapi/config.yaml"
 
   protobuf:
     generatorURL: "http://localhost:9045"
-    configFilePath: "mghaigh/common-config/config/generators/protobuf/config.yaml"
+    configFilePath: "api-generation/common-config/config/generators/protobuf/config.yaml"
 
   #reversed:
   #  generatorURL: "http://localhost:9035"
