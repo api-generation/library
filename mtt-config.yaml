@@ -14,7 +14,7 @@ dependencies:
   "api-generation/core-types": "1.0.0"
 loader:
   loaderURL: "http://localhost:7010"
-  configFilePath: "mghaigh/common-config/config/loaders/ea-xmi/config.yaml"
+  configFilePath: ""api-generation/common-config/config/loaders/ea-xmi/config.yaml"
 generators:
   #  aoco:
   #    generatorURL: "http://localhost:9015"
