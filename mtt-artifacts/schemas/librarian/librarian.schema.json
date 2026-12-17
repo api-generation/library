@@ -1,0 +1,45 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://apigeneration.tech/api-generation/library/schemas/schemas/librarian/librarian.schema.json",
+    "description": "A Librarian who can order copies of MediaTitles and may act as a manager or mentor for other librarians.",
+    "type": "object",
+    "properties": {
+        "emailAddress": {
+            "type": "string",
+            "format": "email"
+        },
+        "managesLibrarians": {
+            "type": "string",
+            "format": "uri"
+        },
+        "isManagedByLibrarian": {
+            "type": "string",
+            "format": "uri"
+        },
+        "isMentoredByLibrarian": {
+            "type": "string",
+            "format": "uri"
+        },
+        "mentorsLibrarians": {
+            "type": "string",
+            "format": "uri"
+        },
+        "placedMediaCopyOrders": {
+            "type": "string",
+            "format": "uri"
+        },
+        "person": {
+            "description": "A reference to the Person schema",
+            "$ref": "../../../../personal-details/schemas/schemas/person.schema.json"
+        }
+    },
+    "required": [
+        "emailAddress",
+        "managesLibrarians",
+        "isManagedByLibrarian",
+        "isMentoredByLibrarian",
+        "mentorsLibrarians",
+        "placedMediaCopyOrders",
+        "person"
+    ]
+}

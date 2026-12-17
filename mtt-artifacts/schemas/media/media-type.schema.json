@@ -1,0 +1,11 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://apigeneration.tech/api-generation/library/schemas/schemas/media/media-type.schema.json",
+    "description": "The types of MediaTitle that the library holds.",
+    "type": "string",
+    "enum": [
+        "BOOK",
+        "VIDEO",
+        "AUDIO"
+    ]
+}

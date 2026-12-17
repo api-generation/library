@@ -1,0 +1,14 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://apigeneration.tech/api-generation/library/schemas/schemas/media/test-2.schema.json",
+    "type": "object",
+    "properties": {
+        "test2Att1": {
+            "type": "string",
+            "format": "email"
+        }
+    },
+    "required": [
+        "test2Att1"
+    ]
+}
