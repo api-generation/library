@@ -1,1 +1,0 @@
-{"packageId":"78108fca-47cf-44bc-90ca-a7799ccf606a","umlElement":{"id":"72c976ab-521d-4984-ae7f-485449a2f3a0","umlType":"UmlDiagram","title":"personal-details","stereotypes":[],"notes":"The abstract Person type, which is specialized by the Borrower and Librarian types, and its associations","tags":{},"dependencyIds":[]}}
